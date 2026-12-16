@@ -277,3 +277,65 @@ blockquote {
     letter-spacing: 0.06em;
   }
 }
+
+/* CV page: the PDF pages shown as paper sheets on a grey desk. */
+.cv-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2.4rem;
+}
+
+.cv-actions a {
+  padding: 0.6rem 1.2rem;
+  border: 1px solid var(--table-border-color);
+  color: var(--fg) !important;
+  font-size: 1.3rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.cv-actions a:hover {
+  border-color: var(--fg);
+}
+
+.cv-sheets {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  padding: 3rem;
+  background: color-mix(in srgb, var(--fg) 8%, var(--bg));
+}
+
+.cv-sheet {
+  position: relative;
+  aspect-ratio: 210 / 297;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+.cv-sheet img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Invisible hotspots over the links printed in the PDF. */
+.cv-link {
+  position: absolute;
+}
+
+.cv-link:hover,
+.cv-link:focus-visible {
+  outline: 2px solid #1a73e8;
+  outline-offset: 1px;
+  background: rgba(26, 115, 232, 0.08);
+}
+
+@media (max-width: 700px) {
+  .cv-sheets {
+    gap: 1.6rem;
+    padding: 1rem;
+  }
+}

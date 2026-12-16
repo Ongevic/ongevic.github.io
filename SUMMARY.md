@@ -3,6 +3,4 @@
 - [Home](README.md)
 - [CV](cv.md)
 - [Research](research.md)
-- [Playground](playground.md)
-- [Updates](updates.md)
 

@@ -27,6 +27,7 @@ desktop.ini
 
 # Local authoring tools - the repository holds website content only
 /EDITING.md
+/NOTES.md
 /*.ps1
 
 # Secrets and credentials - never commit these

@@ -24,4 +24,4 @@ I’m interested in the point where climate data stops being an abstract project
 
 ## Connect
 
-[GitHub](https://github.com/Ongevic) · [LinkedIn](https://www.linkedin.com/in/victor-nyabuti-ongera-156394114/) · [PDF CV](assets/docs/Victor-Ongera-CV.pdf)
+[GitHub](https://github.com/Ongevic) · [LinkedIn](https://www.linkedin.com/in/victor-nyabuti-ongera-156394114/) · [CV](cv.md)
