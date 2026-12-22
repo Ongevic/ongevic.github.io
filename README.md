@@ -4,7 +4,7 @@ Climate. Crops. Decisions.
 
 I’m Victor Nyabuti Ong'era, a PhD researcher working on climate-resilient farming systems. I use crop models, seasonal forecasts, remote sensing, and environmental data to study practical adaptation choices.
 
-[See my research](research.md) · [Read my CV](cv.md)
+[See my research](research.md) · [Read my CV](cv.md) · [Work with me](consulting.md)
 
 ## Current work
 

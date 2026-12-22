@@ -339,3 +339,27 @@ blockquote {
     padding: 1rem;
   }
 }
+
+/* Tables: thin rules only, aligned with the text. */
+.content main table {
+  width: 100%;
+  margin: 0;
+}
+
+.content main table thead,
+.content main table tbody tr:nth-child(2n) {
+  background: transparent;
+}
+
+.content main table thead tr,
+.content main table tbody tr {
+  border: 0;
+  border-bottom: 1px solid var(--table-border-color);
+}
+
+.content main table th,
+.content main table td {
+  padding: 0.8rem 1.2rem 0.8rem 0;
+  border: 0;
+  text-align: left;
+}
