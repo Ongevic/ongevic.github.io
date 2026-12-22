@@ -1,3 +1,5 @@
+<!-- description: Research by Victor Nyabuti Ong'era on crop simulation, climate change impacts, and remote sensing, with publications and open-source tools. -->
+
 # Research
 
 This is a compact portfolio of projects around crop simulation, climate services, remote sensing, and environmental data analysis.
@@ -32,6 +34,15 @@ That meant working with historical weather records, future climate datasets in R
 
 The project strengthened my interest in connecting climate-data work to agricultural choices rather than treating projections as an end in themselves.
 
+## Publications
+
+### Book chapters
+
+- Khare, S., Kumar, D., & Nyabuti Ong'era, V. (2026). Handling big data. In *Geospatial and Hydrological Modelling for Sustainable Land and Water Management*. CRC Press, Taylor & Francis. [doi.org/10.1201/9781003596080-18](https://doi.org/10.1201/9781003596080-18)
+- Tiwari, S., Khare, S., Kumar, D., & Nyabuti Ong'era, V. (2026). Remote sensing and GIS applications for solid waste management in hilly terrains. In *Geospatial and Hydrological Modelling for Sustainable Land and Water Management*. CRC Press, Taylor & Francis. [doi.org/10.1201/9781003596080-12](https://doi.org/10.1201/9781003596080-12)
+
+See also my [ORCID record](https://orcid.org/0000-0002-6603-0718).
+
 ## Code and tools
 
 The practical side of my work: repositories, tools, side projects, and guides.
@@ -46,7 +57,7 @@ A compact utility for shaping and surfacing GitHub activity.
 
 ### [ssh-client](https://github.com/Ongevic/ssh-client)
 
-A small SSH-focused build for remote workflows and command-line access.
+An SSH and SFTP file client for Windows, with a terminal version written in Rust.
 
 ### [IUSS Pavia CARISMA website](https://github.com/IUSSPavia-CARISMA/iusspavia-carisma.github.io)
 

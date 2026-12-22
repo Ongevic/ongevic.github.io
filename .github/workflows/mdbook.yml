@@ -25,6 +25,7 @@ jobs:
           mkdir bin
           curl -sSL https://github.com/rust-lang/mdBook/releases/download/v0.5.4/mdbook-v0.5.4-x86_64-unknown-linux-gnu.tar.gz | tar -xz --directory=bin
       - name: Configure Pages
+        id: pages
         uses: actions/configure-pages@v5
       - name: Prepare clean book source
         run: |
@@ -38,6 +39,8 @@ jobs:
         run: |
           bin/mdbook build _book_source --dest-dir book
           rm book/book.toml
+      - name: Add search tags, link previews and sitemap
+        run: python3 .github/add_seo.py book "${{ steps.pages.outputs.base_url }}"
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4
         with:

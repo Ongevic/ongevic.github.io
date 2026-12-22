@@ -1,8 +1,12 @@
+<!-- description: Crop yield risk analysis for African agriculture, plus gridded simulations, large climate datasets, private AI models, and custom apps. -->
+
 # Consulting
 
 **Know what the harvest could do before you price, lend, or plant against it.**
 
 I run several crop models side by side for African agriculture and report how much they disagree. Insurers, lenders, agri-food companies, and development programmes get a range they can defend, not a single number they have to hope for.
+
+I also help teams with [data, computing, and AI](#data-computing-and-ai).
 
 [See prices](#engagements) · [Start a conversation](#contact)
 
@@ -21,6 +25,7 @@ Weather stations are sparse, soil and cultivar data are patchy, and many tools w
 | [Yield-Risk Sprint](#yield-risk-sprint) | €4,950 fixed | 2 weeks |
 | [Full Assessment](#full-assessment) | €9,500–14,500 fixed | 4–6 weeks |
 | [Modelling Partner](#modelling-partner) | €3,500 / month | Ongoing |
+| [Data, computing, and AI](#data-computing-and-ai) | €750 / day or fixed quote | As needed |
 | [Advisory day](#advisory-day) | €750 / day | As needed |
 
 ### Yield-Risk Sprint
@@ -57,7 +62,18 @@ Weather stations are sparse, soil and cultivar data are patchy, and many tools w
 
 Travel and expenses are billed separately.
 
-## How it works
+## Data, computing, and AI
+
+*For research groups and companies with more data, or more manual work, than they can handle*
+
+- **Gridded simulations.** Take a crop model from single sites to a whole region on a computing cluster, with checks that every grid cell really ran.
+- **Large climate datasets.** Download, subset, and process NetCDF data from Copernicus, ISIMIP, and ESGF without filling your disks.
+- **Storage and file management.** Plan file formats, compression, and clean-up so large outputs fit the space you have and stay quick to read.
+- **AI for everyday work.** Find the repetitive tasks worth automating, build the workflow, and train your team to check the results.
+- **Private AI models.** Set up open models on your own machines, so sensitive files stay in-house.
+- **Small apps.** Desktop and command-line tools in Rust or Python, built in modules so they are easy to extend. One example is my [SSH file client](https://github.com/Ongevic/ssh-client).
+
+## How a yield-risk project works
 
 1. **Frame the decision** (days 1–2). We agree the crop, region, time horizon, and the decision the numbers must support.
 2. **Assemble and calibrate** (week 1). I gather climate, soil, cultivar, and management data and calibrate the models to local conditions. Gaps are stated openly.
@@ -74,6 +90,8 @@ My background and publications are in my [CV](cv.md), and the projects are under
 
 ## Contact
 
-Tell me the crop, the region, the decision, and the deadline. I will say which engagement fits, or tell you if it is not work I should take on.
+For yield risk, tell me the crop, the region, the decision, and the deadline. For data or AI work, tell me what takes too long today. I will say what fits, or tell you if it is not work I should take on.
 
 [Message me on LinkedIn](https://www.linkedin.com/in/victor-nyabuti-ongera-156394114/)
+
+Students: see [thesis coaching](thesis.md).

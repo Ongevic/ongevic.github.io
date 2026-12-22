@@ -4,4 +4,5 @@
 - [CV](cv.md)
 - [Research](research.md)
 - [Consulting](consulting.md)
+  - [Thesis coaching](thesis.md)
 

@@ -1,3 +1,5 @@
+<!-- description: Victor Nyabuti Ong'era is a crop modeller and PhD researcher at IUSS Pavia working on climate risk, crop yields, and farming decisions. -->
+
 # Making climate information useful for farming
 
 Climate. Crops. Decisions.
@@ -5,6 +7,12 @@ Climate. Crops. Decisions.
 I’m Victor Nyabuti Ong'era, a PhD researcher working on climate-resilient farming systems. I use crop models, seasonal forecasts, remote sensing, and environmental data to study practical adaptation choices.
 
 [See my research](research.md) · [Read my CV](cv.md) · [Work with me](consulting.md)
+
+## Open to work
+
+I finish my PhD in 2027 and I am open to roles in crop and climate modelling, scientific computing, and applied AI, in research or industry. I also take [consulting projects](consulting.md).
+
+[Message me on LinkedIn](https://www.linkedin.com/in/victor-nyabuti-ongera-156394114/)
 
 ## Current work
 

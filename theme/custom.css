@@ -363,3 +363,13 @@ blockquote {
   border: 0;
   text-align: left;
 }
+
+/* CV page: the same CV as text, folded under the sheets. */
+.cv-text {
+  margin-top: 3rem;
+}
+
+.cv-text > summary {
+  color: var(--links);
+  cursor: pointer;
+}
