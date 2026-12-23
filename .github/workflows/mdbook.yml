@@ -31,9 +31,9 @@ jobs:
         run: |
           mkdir _book_source
           cp book.toml _book_source/
-          # Copy every tracked top-level Markdown page, so adding a new page
+          # Copy Google's site verification file and every tracked top-level Markdown page, so adding a new page
           # never requires editing this workflow.
-          git ls-files -z -- '*.md' ':!:*/*' | xargs -0 cp -t _book_source/
+          git ls-files -z -- '*.md' 'google*.html' ':!:*/*' | xargs -0 cp -t _book_source/
           cp -R assets theme _book_source/
       - name: Build
         run: |

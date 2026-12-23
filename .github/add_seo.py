@@ -18,7 +18,7 @@ COMMENT = re.compile(r"<!--\s*description:\s*(.+?)\s*-->", re.S)
 
 urls = []
 for page in sorted(book.glob("*.html")):
-    if page.name in SKIP:
+    if page.name in SKIP or page.name.startswith("google"):  # verification file stays as sent
         continue
     text = page.read_text(encoding="utf-8")
     default = META.search(text)
